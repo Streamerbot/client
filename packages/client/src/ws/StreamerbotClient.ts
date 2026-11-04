@@ -726,6 +726,12 @@ export class StreamerbotClient {
   private async updateSupportedEvents(): Promise<void> {
     if (!this.ready) return;
 
+    if (this.info?.source && this.info.source !== 'websocketServer') {
+      this.logger?.debug(`Connected to Streamer.bot source "${this.info.source}", skipping supported events fetch`);
+      this.supportedEvents = StreamerbotEvents as StreamerbotEventsTypeWriteable;
+      return;
+    }
+
     try {
       const eventsResponse = await this.getEvents();
       if (eventsResponse.status !== 'ok' || !eventsResponse.events) {
