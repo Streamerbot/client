@@ -1,7 +1,7 @@
 export default defineNuxtConfig({
   extends: ['docus'],
 
-  modules: ['@vueuse/nuxt', 'nuxt-og-image', 'nuxt-link-checker'],
+  modules: ['@vueuse/nuxt'],
 
   app: {
     baseURL: '/client/',
@@ -11,9 +11,17 @@ export default defineNuxtConfig({
   },
 
   site: {
-    url: 'https://streamerbot.github.io/',
+    url: 'https://streamerbot.github.io',
     name: 'Streamer.bot WebSocket Client',
     twitterCard: 'summary_large_image',
+  },
+
+  mcp: {
+    enabled: false,
+  },
+
+  robots: {
+    enabled: false,
   },
 
   colorMode: {
@@ -24,14 +32,9 @@ export default defineNuxtConfig({
   css: ['~/assets/css/main.css'],
 
   nitro: {
-    routeRules: {
-      '/get-started': { redirect: { to: '/get-started/installation', statusCode: 301 } },
-      '/guide': { redirect: { to: '/guide/actions', statusCode: 301 } },
-      '/api': { redirect: { to: '/api/config', statusCode: 301 } },
-      '/api/methods': { redirect: { to: '/api/requests', statusCode: 301 } },
-    },
     prerender: {
       crawlLinks: true,
+      routes: ['/'],
     },
   },
 
@@ -53,10 +56,6 @@ export default defineNuxtConfig({
       { name: 'Jost', weights: [200, 300, 400, 500, 600, 700], global: true },
       { name: 'DM Mono', weights: [300, 400, 500], global: true },
     ],
-  },
-
-  future: {
-    compatibilityVersion: 4,
   },
 
   compatibilityDate: '2026-07-09',

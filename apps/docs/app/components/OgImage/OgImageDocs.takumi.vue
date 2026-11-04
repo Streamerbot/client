@@ -5,12 +5,12 @@ defineOptions({
 });
 
 const {
-  title,
+  title = 'Streamer.bot Client',
   description = '',
   icon,
   headline,
 } = defineProps<{
-  title: string;
+  title?: string;
   description?: string;
   icon?: string;
   headline?: string;
@@ -34,8 +34,8 @@ const {
       ]"
     />
 
-    <div class="row-start-2 col-start-2 p-8">
-      <div class="absolute top-0 right-0 flex items-center text-4xl font-logo">
+    <div class="relative row-start-2 col-start-2 p-8">
+      <div class="absolute top-8 right-8 flex items-center text-4xl font-logo">
         <img src="https://streamer.bot/logo-transparent.svg" class="h-[1em] w-auto mb-1 mr-2" />
         <span class="text-toned font-normal tracking-tight">
           Streamer.bot
@@ -62,7 +62,7 @@ const {
             {{ description }}
           </div>
         </div>
-        <div v-if="icon" class="absolute bottom-0 right-0">
+        <div v-if="icon" class="absolute bottom-8 right-8">
           <UIcon :name="icon" mode="svg" class="size-30 text-primary-100 opacity-50" />
         </div>
       </div>

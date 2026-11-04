@@ -28,7 +28,8 @@ jobs:
 
     env:
       NUXT_HOST: 0.0.0.0
-      NUXT_PUBLIC_SITE_URL: "https://streamerbot.github.io/client"
+      NUXT_PUBLIC_SITE_URL: "https://streamerbot.github.io/client/"
+      NUXT_APP_BASE_URL: "/client/"
 
     steps:
       - name: Checkout

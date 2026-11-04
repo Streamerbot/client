@@ -5,12 +5,12 @@ defineOptions({
 });
 
 const {
-  title,
+  title = 'Streamer.bot Client',
   description = '',
   icon,
   headline,
 } = defineProps<{
-  title: string;
+  title?: string;
   description?: string;
   icon?: string;
   headline?: string;

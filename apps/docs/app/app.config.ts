@@ -1,4 +1,12 @@
 export default defineAppConfig({
+  docus: {
+    locale: 'en',
+  },
+  seo: {
+    titleTemplate: '%s | Streamer.bot WebSocket Client',
+    title: '',
+    description: 'Official client library for interacting with the Streamer.bot WebSocket API',
+  },
   ui: {
     colors: {
       primary: 'sky',
