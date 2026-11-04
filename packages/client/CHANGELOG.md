@@ -1,5 +1,11 @@
 # @streamerbot/client
 
+## 2.0.2
+
+### Patch Changes
+
+- Only call GetEvents automatically on websocketServer source
+
 ## 2.0.1
 
 ### Patch Changes

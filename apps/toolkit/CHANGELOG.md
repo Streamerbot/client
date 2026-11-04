@@ -1,5 +1,14 @@
 # @streamerbot/toolkit
 
+## 2.0.2
+
+### Patch Changes
+
+- Only call GetEvents automatically on websocketServer source
+- Updated dependencies
+  - @streamerbot/client@2.0.2
+  - @streamerbot/vue@2.0.3
+
 ## 2.0.1
 
 ### Patch Changes
